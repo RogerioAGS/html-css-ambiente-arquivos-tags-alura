@@ -10,18 +10,15 @@ Dar os primeiros passos no desenvolvimento web front-end, configurando o ambient
 
 ```text
 html-css-ambiente-arquivos-tags-alura/
-├── 01-ambiente-e-documentacao/
-├── 02-estrutura-e-tags-html/
-├── 03-html-semantico/
-├── 04-primeiros-estilos-css/
-├── 05-projeto-portfolio/
-│   ├── index.html
-│   ├── style.css
-│   └── assets/
-├── .gitignore
+├── Imagens HTML/
+├── PORTFÓLIO/
+├── Portfólio-HTML-e-CSS_1/
+├── Portfólio-HTML-e-CSS_2/
+├── Portfólio-HTML-e-CSS_3/
+├── Portfólio-HTML-e-CSS_4/
+├── Portfólio-HTML-e-CSS_5/
 └── README.md
 ```
-
 ## 📚 Conteúdos Praticados
 
 - **Ambiente e Fluxo de Estudo:** instalação e configuração das ferramentas e consulta à documentação oficial
