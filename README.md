@@ -32,7 +32,5 @@ html-css-ambiente-estrutura-estilo-alura/
 - **Design e Inspeção:** Figma e Chrome DevTools
 - **Editor e Versionamento:** VS Code, Git, GitHub e GitHub Pages
 
-## 🌐 Visualização
 
-Após publicar a pasta ou branch configurada em **Settings → Pages**, o site estático fica acessível pela URL do GitHub Pages do repositório.
 
